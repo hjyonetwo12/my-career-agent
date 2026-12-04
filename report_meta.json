@@ -1,11 +1,11 @@
 {
-  "report_version_id": "rep-29492cf6",
-  "scan_date": "2026-12-01",
-  "generated_at": "2026-12-01 21:17:55 CST",
+  "report_version_id": "rep-6bf6e68d",
+  "scan_date": "2026-12-04",
+  "generated_at": "2026-12-04 08:17:32 CST",
   "profile_version_id": "v-c5423e95",
-  "total_items": 15819,
-  "current_27_jobs": 5597,
-  "active_companies": 332,
-  "high_match_jobs": 91,
+  "total_items": 15977,
+  "current_27_jobs": 5676,
+  "active_companies": 329,
+  "high_match_jobs": 80,
   "hidden_jobs": 2
 }
